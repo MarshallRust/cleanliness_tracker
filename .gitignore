@@ -222,3 +222,20 @@ Image_annotator/dataset/
 Image_annotator/dataset_classification/
 Image_annotator/data_classification/
 Image_annotator/runs/
+
+# --- new layout ---
+data/
+*.pt
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.PNG
+*.heic
+*.HEIC
+legacy/Image_annotator/runs/
+legacy/Image_annotator/dataset/
+legacy/Image_annotator/dataset_classification/
+legacy/Image_annotator/data_classification/
+.DS_Store
